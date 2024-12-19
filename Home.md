@@ -10,6 +10,6 @@ Desenvolver um bot para o Discord utilizando a biblioteca [discord.js](https://d
 
 ## 🤖 Ícone do Bot
 
-<img src="./doc/botzin2.png" alt="Ícone do Bot" width="512" height="512">
+<img src="https://github.com/Guilherme-DSGL/PI-II/blob/main/doc/botzin2.png" alt="Ícone do Bot" width="512" height="512">
 
 ---
