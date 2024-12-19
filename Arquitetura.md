@@ -24,3 +24,11 @@ A aplicação seguirá o padrão **MVC** (Model-View-Controller) com o objetivo 
 - O sistema armazena as questões e informações relacionadas à OBI em um arquivo **CSV**, que é processado e manipulado pelas camadas do modelo e controller.
 
 ---
+
+
+## 🛠️ Tecnologias e bibliotecas que irão ser utilizadas
+
+- **[![Discord.js](https://img.icons8.com/color/20/discord-logo.png) Discord.js](https://discord.js.org/):** Biblioteca Node.js para criar bots no Discord.  
+- **[![Node.js](https://img.icons8.com/fluency/20/node-js.png) Node.js](https://nodejs.org/):** Ambiente de execução JavaScript no lado do servidor.  
+- **[![CSV](https://img.icons8.com/ios/20/ffffff/csv.png) csv-parser](https://www.npmjs.com/package/csv-parser):** Biblioteca para ler e processar arquivos CSV, utilizada para acessar dados das questões da OBI.  
+- **[![Generative AI](https://img.icons8.com/fluency/20/artificial-intelligence.png) generative-ai](https://ai.google.dev/):** Biblioteca para integração com a API Gemini, utilizada para gerar insights sobre as questões da OBI.
